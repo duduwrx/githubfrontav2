@@ -1,0 +1,159 @@
+:root {
+    --cor-fundo-principal: #1e1e1e;
+    --cor-fundo-secundario: #282828;
+    --cor-texto-principal: #ffffff;
+    --cor-destaque: #00bcd4;
+    --cor-borda: #444444;
+    --cor-sombra: rgba(0, 0, 0, 0.4);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--cor-fundo-principal);
+    color: var(--cor-texto-principal);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header, footer {
+    background-color: var(--cor-fundo-secundario);
+    text-align: center;
+    padding: 1.5em 0;
+    width: 100%;
+    box-shadow: 0 2px 5px var(--cor-sombra);
+}
+
+header h1 {
+    font-size: 2em;
+    color: var(--cor-destaque);
+}
+
+footer p {
+    font-size: 0.8em;
+    color: var(--cor-borda);
+}
+
+main {
+    flex-grow: 1;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px 20px;
+}
+
+.form, .lista-section {
+    background-color: var(--cor-fundo-secundario);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px var(--cor-sombra);
+    width: 100%;
+    max-width: 500px;
+}
+
+.form h2, .lista-section h2 {
+    color: var(--cor-destaque);
+    border-bottom: 2px solid var(--cor-borda);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    font-size: 1.5em;
+}
+
+#healthForm {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: var(--cor-texto-principal);
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    padding: 10px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 4px;
+    background-color: #333333;
+    color: var(--cor-texto-principal);
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: var(--cor-destaque);
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 188, 212, 0.5);
+}
+
+textarea {
+    resize: vertical;
+}
+
+button[type="submit"] {
+    background-color: var(--cor-destaque);
+    color: var(--cor-fundo-secundario);
+    border: none;
+    padding: 12px 20px;
+    margin-top: 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+button[type="submit"]:hover {
+    background-color: #00acc1;
+}
+
+button[type="submit"]:active {
+    transform: scale(0.98);
+}
+
+#registroLista {
+    list-style-type: none;
+    padding: 0;
+}
+
+#registroLista li {
+    background-color: #333333;
+    border: 1px solid var(--cor-borda);
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px var(--cor-sombra);
+    transition: background-color 0.3s;
+}
+
+#registroLista li:hover {
+    background-color: #3a3a3a;
+}
+
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 10px;
+    }
+
+    .form, .lista-section {
+        max-width: 100%;
+    }
+
+    header h1 {
+        font-size: 1.5em;
+    }
+}

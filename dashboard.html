@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Saúde Ocupacional</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+    <header>
+        <h1>Controle de Registros de Saúde Ocupacional</h1>
+    </header>
+
+    <main>
+        <section class="form">
+            <h2>Registrar Informações de Saúde do Funcionário</h2>
+
+            <form id="healthForm">
+
+                <label for="nome">Nome do Funcionário:</label>
+                <input type="text" id="nome" name="nome" required minlength="3">
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="cargo">Cargo:</label>
+                <input type="text" id="cargo" name="cargo" required>
+
+                <label for="tipo">Tipo de Registro:</label>
+                <select id="tipo" name="tipo" required>
+                    <option value="">Selecione...</option>
+                    <option value="Exame">Exame Médico</option>
+                    <option value="Afastamento">Afastamento</option>
+                    <option value="Acao Preventiva">Ação Preventiva</option>
+                </select>
+
+                <label for="descricao">Descrição do Registro:</label>
+                <textarea id="descricao" name="descricao" rows="4" required></textarea>
+
+                <button type="submit">Salvar Registro</button>
+            </form>
+        </section>
+
+        <section class="lista-section">
+            <h2>Registros Cadastrados</h2>
+            <ul id="registroLista"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>FRONT-END FRAMEWORKS 2025. AVALIAÇÃO 2</p>
+    </footer>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
+
